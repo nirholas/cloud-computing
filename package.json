@@ -1,0 +1,20 @@
+{
+  "name": "cloud-computing",
+  "version": "1.0.0",
+  "description": "A plain-language glossary of 153 cloud computing, AI/ML, data and infrastructure terms, with a Node CLI to look terms up and validate the glossary.",
+  "type": "module",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "nirholas (https://github.com/nirholas)",
+  "keywords": ["cloud-computing", "glossary", "ai", "machine-learning", "data-analytics", "databases", "infrastructure", "devops", "kubernetes", "llms-txt"],
+  "repository": { "type": "git", "url": "git+https://github.com/nirholas/cloud-computing.git" },
+  "homepage": "https://nirholas.github.io/cloud-computing/",
+  "bugs": { "url": "https://github.com/nirholas/cloud-computing/issues" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "check": "node scripts/glossary.mjs check",
+    "define": "node scripts/glossary.mjs define",
+    "search": "node scripts/glossary.mjs search",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
