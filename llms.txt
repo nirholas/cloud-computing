@@ -1,9 +1,22 @@
 # cloud-computing
 
-> A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms.
+> A plain-language glossary of 153 cloud computing, AI/ML, data analytics, database and infrastructure terms, kept in README.md with a mirrored JSON block and a dependency-free Node CLI for lookups.
 
-## Links
+The whole glossary lives in `README.md`: seven `##` sections of `###` term headings, then one fenced `json` block with the same entries as `{ "<section>": [{ "topic", "question", "description" }] }`.
 
-- Repository: https://github.com/nirholas/cloud-computing
-- Author: https://github.com/nirholas
-- Full documentation: https://raw.githubusercontent.com/nirholas/cloud-computing/main/llms-full.txt
+## Docs
+
+- [README](https://github.com/nirholas/cloud-computing/blob/main/README.md): the glossary itself, plus the quickstart
+- [Getting started](https://github.com/nirholas/cloud-computing/blob/main/docs/getting-started.md): clone, look up a term, verify the install
+- [Examples](https://github.com/nirholas/cloud-computing/blob/main/docs/examples.md): every CLI command and how to load the JSON block from Node
+
+## Code
+
+- [scripts/glossary.mjs](https://github.com/nirholas/cloud-computing/blob/main/scripts/glossary.mjs): CLI (`define`, `search`, `list`, `check`) and exported parser helpers
+- [tests/glossary.test.mjs](https://github.com/nirholas/cloud-computing/blob/main/tests/glossary.test.mjs): `node --test` suite, run with `npm test`
+
+## Optional
+
+- [Full context for LLMs](https://raw.githubusercontent.com/nirholas/cloud-computing/main/llms-full.txt)
+- [AGENTS.md](https://github.com/nirholas/cloud-computing/blob/main/AGENTS.md): conventions for coding agents
+- [Documentation site](https://nirholas.github.io/cloud-computing/)

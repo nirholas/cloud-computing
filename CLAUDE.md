@@ -1,8 +1,8 @@
 # cloud-computing
 
 > A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms.
-> Documentation only: everything lives in `README.md`, so there is nothing to build,
-> install, or test.
+> Everything lives in `README.md`, so there is nothing to build or install. Run
+> `npm test` to validate it.
 
 ### Terminal Management
 

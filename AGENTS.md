@@ -7,8 +7,10 @@
 cloud-computing is a documentation-only repository written in Markdown. The whole
 glossary lives in `README.md`: 153 terms grouped under seven topic headings, with the
 same content mirrored as a JSON block at the end of that file. There is no build step,
-no dependency install, and no test suite. To validate a change, confirm the JSON block
-still parses and that every entry in it has a matching `###` heading above.
+no dependency install. To validate a change run `node scripts/glossary.mjs check` (the JSON
+block must parse and every entry in it must have a matching `###` heading above, and the
+reverse) and `npm test`. When you add or remove a term, update both the heading and the JSON
+block, and the term count stated in the README intro.
 
 ### Terminal Management
 
