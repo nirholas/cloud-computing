@@ -11,6 +11,22 @@ A plain-language glossary of cloud computing, AI/ML, data, and infrastructure te
 
 **How to use it:** browse the sections below, or use your browser's find (Ctrl/Cmd-F) to jump to a term. The end of this file also carries the same glossary as a JSON block, so it can be loaded directly by tooling.
 
+## Quickstart
+
+The glossary is also a small command-line tool. It needs only [Node.js](https://nodejs.org) 18 or newer and has no dependencies to install.
+
+```bash
+git clone https://github.com/nirholas/cloud-computing.git
+cd cloud-computing
+node scripts/glossary.mjs define "federated learning"   # print one entry
+node scripts/glossary.mjs search kubernetes              # find terms by name or description
+node scripts/glossary.mjs list databases                 # list every term in a section
+node scripts/glossary.mjs check                          # verify headings and the JSON block agree
+npm test                                                 # run the test suite
+```
+
+Sections for `list` are `ai_and_ml`, `applications_of_ai`, `app_modernization`, `cloud_basics`, `data_analytics`, `databases` and `infrastructure` (the display names also work, for example `list "AI and ML"`). More recipes, including loading the JSON block from your own code, are in [docs/examples.md](docs/examples.md).
+
 ## AI and ML
 
 ### AIOps
