@@ -2,9 +2,10 @@
 
 ## Overview
 
-cloud-computing is a documentation-only repository: a plain-language glossary of cloud
-computing, AI/ML, data, and infrastructure terms. It ships no executable code and has no
-dependencies, so its attack surface is limited to the content of the Markdown files.
+cloud-computing is a plain-language glossary of cloud computing, AI/ML, data, and
+infrastructure terms. It has no dependencies. Its only executable code is the Node.js
+command-line lookup in `scripts/glossary.mjs`, which reads `README.md` from disk and makes
+no network requests, so the attack surface is the glossary content and that script.
 
 ## Reporting a Vulnerability
 

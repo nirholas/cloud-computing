@@ -1,6 +1,6 @@
 # cloud-computing examples
 
-Every command below runs from the repository root with Node.js 18 or newer. There is nothing to install.
+Every command below runs from the repository root with Node.js 22.20 or newer (or 24.5 and newer). There is nothing to install.
 
 ## Look up one term
 

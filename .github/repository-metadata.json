@@ -1,14 +1,20 @@
 {
     "name": "cloud-computing",
-    "description": "A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms.",
+    "description": "Plain-language glossary of 153 cloud computing, AI/ML, data and infrastructure terms, also available as JSON and a Node.js command-line lookup.",
     "version": "1.0.0",
     "publisher": "nirholas",
     "repository": "https://github.com/nirholas/cloud-computing",
-    "language": "Markdown",
+    "language": "Markdown, JavaScript",
     "topics": [
-        "nirholas",
-        "computing",
-        "cloud",
-        "open-source"
+        "artificial-intelligence",
+        "cloud-computing",
+        "devops",
+        "documentation",
+        "glossary",
+        "learning-resources",
+        "machine-learning",
+        "cli",
+        "nodejs",
+        "llms-txt"
     ]
 }

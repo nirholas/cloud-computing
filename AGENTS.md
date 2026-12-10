@@ -4,10 +4,10 @@
 
 ## Project Overview
 
-cloud-computing is a documentation-only repository written in Markdown. The whole
-glossary lives in `README.md`: 153 terms grouped under seven topic headings, with the
-same content mirrored as a JSON block at the end of that file. There is no build step,
-no dependency install. To validate a change run `node scripts/glossary.mjs check` (the JSON
+cloud-computing is a Markdown glossary with a small dependency-free Node.js CLI
+(`scripts/glossary.mjs`). The whole glossary lives in `README.md`: 153 terms grouped under seven topic headings, with the
+same content mirrored as a JSON block at the end of that file. There is no build step and no
+dependency install. To validate a change run `node scripts/glossary.mjs check` (the JSON
 block must parse and every entry in it must have a matching `###` heading above, and the
 reverse) and `npm test`. When you add or remove a term, update both the heading and the JSON
 block, and the term count stated in the README intro.

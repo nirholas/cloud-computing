@@ -1,11 +1,11 @@
-# Tech Glossary
+# cloud-computing
 
 <!-- three.ws:badges -->
 [![GitHub stars](https://img.shields.io/github/stars/nirholas/cloud-computing?style=flat&logo=github)](https://github.com/nirholas/cloud-computing/stargazers) [![Last commit](https://img.shields.io/github/last-commit/nirholas/cloud-computing?style=flat)](https://github.com/nirholas/cloud-computing/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)](https://github.com/nirholas/cloud-computing/pulls) [![AI agent friendly](https://img.shields.io/badge/AI%20agents-AGENTS.md%20%2B%20llms.txt-6d5dfc?style=flat)](https://github.com/nirholas/cloud-computing/blob/HEAD/AGENTS.md)
 <!-- /three.ws:badges -->
 
 
-A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms — 153 entries grouped by topic, each with a one-line explanation of what the term means and why it matters.
+cloud-computing is a plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms that explains each one in a line: 153 entries grouped by topic, each saying what the term means and why it matters. It also ships as a JSON block and a dependency-free Node.js command-line lookup.
 
 **Contents:** [AI and ML](#ai-and-ml) · [Applications of AI](#applications-of-ai) · [App Modernization](#app-modernization) · [Cloud Basics](#cloud-basics) · [Data Analytics](#data-analytics) · [Databases](#databases) · [Infrastructure](#infrastructure)
 
@@ -13,7 +13,7 @@ A plain-language glossary of cloud computing, AI/ML, data, and infrastructure te
 
 ## Quickstart
 
-The glossary is also a small command-line tool. It needs only [Node.js](https://nodejs.org) 18 or newer and has no dependencies to install.
+The glossary is also a small command-line tool. It needs only [Node.js](https://nodejs.org) 22.20 or newer (or 24.5 and newer, matching `engines` in `package.json`) and has no dependencies to install.
 
 ```bash
 git clone https://github.com/nirholas/cloud-computing.git
@@ -198,7 +198,7 @@ Learn about LangChain, how it works, and examples of LangChain.
 
 ### A Large Language Model
 #### What is a large language model?
-Learn about large language models—how they work, benefits, use cases, and more.
+Learn about large language models: how they work, benefits, use cases, and more.
 
 ### LLMOps
 #### What is LLMOps?
@@ -296,7 +296,7 @@ Learn about the value of FinOps, the five key building blocks of cloud FinOps, a
 
 ### Containers
 #### What are containers?
-Learn about containers—lightweight packages of software that contain all of the necessary elements to run in any environment.
+Learn about containers: lightweight packages of software that contain all of the necessary elements to run in any environment.
 
 ### Containers as a Service (CaaS)
 #### What is containers as a service (CaaS)?
@@ -467,11 +467,11 @@ Learn about how a data cloud works to provides an open, cloud-based data infrast
 
 ### Data Governance
 #### What is data governance?
-Learn about data governance—the practice of making data secure, accurate, and available.
+Learn about data governance: the practice of making data secure, accurate, and available.
 
 ### Data Integration
 #### What is data integration?
-Learn about data integration—the process of unifying data from different sources into a more useful view.
+Learn about data integration: the process of unifying data from different sources into a more useful view.
 
 ### A Data Lake
 #### What is a data lake?
@@ -575,7 +575,7 @@ Learn about arm based processors and how they can be an energy efficient CPU arc
 
 ### Binary Large Object Storage
 #### What is binary large object storage?
-Learn about binary large object storage, a method for storing large amounts of unstructured data—such as images, videos, audio files, and backups—as single objects (blobs) in a database.
+Learn about binary large object storage, a method for storing large amounts of unstructured data (such as images, videos, audio files, and backups) as single objects (blobs) in a database.
 
 ### Cloud Architecture
 #### What is cloud architecture?
@@ -862,7 +862,7 @@ Learn about virtual hosting, a method that allows a single physical server to ho
     {
       "topic": "A Large Language Model",
       "question": "What is a large language model?",
-      "description": "Learn about large language models—how they work, benefits, use cases, and more."
+      "description": "Learn about large language models: how they work, benefits, use cases, and more."
     },
     {
       "topic": "LLMOps",
@@ -989,7 +989,7 @@ Learn about virtual hosting, a method that allows a single physical server to ho
     {
       "topic": "Containers",
       "question": "What are containers?",
-      "description": "Learn about containers—lightweight packages of software that contain all of the necessary elements to run in any environment."
+      "description": "Learn about containers: lightweight packages of software that contain all of the necessary elements to run in any environment."
     },
     {
       "topic": "Containers as a Service (CaaS)",
@@ -1203,12 +1203,12 @@ Learn about virtual hosting, a method that allows a single physical server to ho
     {
       "topic": "Data Governance",
       "question": "What is data governance?",
-      "description": "Learn about data governance—the practice of making data secure, accurate, and available."
+      "description": "Learn about data governance: the practice of making data secure, accurate, and available."
     },
     {
       "topic": "Data Integration",
       "question": "What is data integration?",
-      "description": "Learn about data integration—the process of unifying data from different sources into a more useful view."
+      "description": "Learn about data integration: the process of unifying data from different sources into a more useful view."
     },
     {
       "topic": "A Data Lake",
@@ -1337,7 +1337,7 @@ Learn about virtual hosting, a method that allows a single physical server to ho
     {
       "topic": "Binary Large Object Storage",
       "question": "What is binary large object storage?",
-      "description": "Learn about binary large object storage, a method for storing large amounts of unstructured data—such as images, videos, audio files, and backups—as single objects (blobs) in a database."
+      "description": "Learn about binary large object storage, a method for storing large amounts of unstructured data (such as images, videos, audio files, and backups) as single objects (blobs) in a database."
     },
     {
       "topic": "Cloud Architecture",
@@ -1427,6 +1427,36 @@ Learn about virtual hosting, a method that allows a single physical server to ho
   ]
 }
 ```
+
+## FAQ
+
+### What is cloud-computing?
+
+A glossary of 153 cloud computing, AI/ML, data, and infrastructure terms, each with a one-line explanation. The whole glossary is in this README, with a mirrored JSON block at the end and a small Node.js command-line tool for lookups.
+
+### Which topics does it cover?
+
+Seven sections: AI and ML (15 terms), Applications of AI (43), App Modernization (32), Cloud Basics (11), Data Analytics (20), Databases (13) and Infrastructure (19).
+
+### How do I look up a term from the command line?
+
+Clone the repository and run `node scripts/glossary.mjs define "federated learning"`. Use `search kubernetes` to match names and descriptions, and `list databases` to print every term in a section. See [Quickstart](#quickstart) and [docs/examples.md](docs/examples.md).
+
+### Can I load the glossary from my own code?
+
+Yes. The last fenced `json` block in this file holds every entry as `{ "<section>": [{ "topic", "question", "description" }] }`, and `scripts/glossary.mjs` exports `parseJsonBlock`, `entries`, `find` and `search`. A worked example is in [docs/examples.md](docs/examples.md).
+
+### What do I need to install?
+
+Node.js 22.20 or newer (or 24.5 and newer), as set in the `engines` field of `package.json`. There are no dependencies.
+
+### How do I check that an edit did not break the glossary?
+
+Run `node scripts/glossary.mjs check`. It confirms the JSON block parses, every entry has a topic and description, and each `###` heading has a matching JSON entry and the reverse. `npm test` runs the same check plus tests for the parser and the CLI.
+
+### Can AI agents and LLM tools use it?
+
+Yes. See [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt) and [llms-full.txt](./llms-full.txt), and use the JSON block for a structured copy of every entry.
 
 ## Star History
 

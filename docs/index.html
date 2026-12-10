@@ -1,12 +1,879 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>cloud-computing documentation</title>
-<meta name="description" content="A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms — 153 entries grouped by topic, each with a one-line explanation of what the term means and why ">
-<meta property="og:title" content="cloud-computing documentation">
-<meta property="og:description" content="A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms — 153 entries grouped by topic, each with a one-line explanation of what the term means and why ">
+<title>Cloud computing glossary: 153 cloud, AI/ML, data and infrastructure terms</title>
+<meta name="description" content="A plain-language glossary of 153 cloud computing, AI/ML, data analytics, database and infrastructure terms, also available as JSON and through a dependency-free Node.js command-line lookup.">
+<link rel="canonical" href="https://nirholas.github.io/cloud-computing/">
+<meta property="og:site_name" content="cloud-computing">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128230;</text></svg>">
+<meta property="og:url" content="https://nirholas.github.io/cloud-computing/">
+<meta property="og:title" content="Cloud computing glossary: 153 cloud, AI/ML, data and infrastructure terms">
+<meta property="og:description" content="A plain-language glossary of 153 cloud computing, AI/ML, data analytics, database and infrastructure terms, also available as JSON and through a dependency-free Node.js command-line lookup.">
+<meta property="og:image" content="https://nirholas.github.io/cloud-computing/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="cloud-computing, a plain-language glossary of 153 cloud, AI/ML, data and infrastructure terms">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cloud computing glossary: 153 cloud, AI/ML, data and infrastructure terms">
+<meta name="twitter:description" content="A plain-language glossary of 153 cloud computing, AI/ML, data analytics, database and infrastructure terms, also available as JSON and through a dependency-free Node.js command-line lookup.">
+<meta name="twitter:image" content="https://nirholas.github.io/cloud-computing/assets/og-image.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#9729;</text></svg>">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "DefinedTermSet",
+   "@id": "https://nirholas.github.io/cloud-computing/#glossary",
+   "name": "Cloud computing glossary",
+   "description": "A plain-language glossary of 153 cloud computing, AI/ML, data analytics, database and infrastructure terms, also available as JSON and through a dependency-free Node.js command-line lookup.",
+   "url": "https://nirholas.github.io/cloud-computing/",
+   "hasDefinedTerm": [
+    {
+     "@type": "DefinedTerm",
+     "name": "AIOps",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Agentic AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "An AI Model",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Convolutional Neural Networks",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Entity Extraction",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Federated Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Foundation Models",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Generative Adversarial Networks",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Model Context Protocol",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Reinforcement Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Robotic Process Automation",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Stemming",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Vibe Coding",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Multi-Agent System",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "GPT",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Applications of Artificial Intelligence",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Artificial Intelligence",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Artificial General Intelligence",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Artificial Intelligence Versus Machine Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Agents",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Chatbots",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Code Generation",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Data Analytics",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI in Banking",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI for Developers",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI in Finance",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI in Healthcare",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Hallucinations",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Summarization",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cognitive Computing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Conversational AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Data Labeling",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Deep Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Deep Learning Versus Machine Learning Versus AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Enterprise AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Full-Text Search",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Fuzzy Search",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Generative AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A GPU and Its Role in AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Human-in-the-Loop",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Kubeflow",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "LangChain",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Large Language Model",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "LLMOps",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Machine Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "MLOps",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Multimodal AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Natural Language Processing (NLP)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Neural Network",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Optical Character Recognition (OCR)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Prompt Engineering",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Retrieval-Augmented Generation",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Semantic Search",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Supervised Versus Unsupervised Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Supervised Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Text-to-Image AI",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Time Series",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Unsupervised Learning",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Platform Engineering Versus DevOps",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "AI Inference",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Kubernetes Cluster",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "An Application Platform",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "API Development",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "API Management",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Application Monitoring",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Batch Inference",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud FinOps",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Containers",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Containers as a Service (CaaS)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Containerization",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Containerized Applications",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Container Orchestration",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Event Driven Architecture",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Hybrid Cloud",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Internal Developer Platform",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Istio",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Kubernetes",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Legacy Modernization",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Low Code",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Low Code Vs. No Code",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "No Code",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "OpenTelemetry",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Private Cloud",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Public Cloud",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Python Hosting",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Serverless Computing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Containers Versus VMs (Virtual Machines)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Prometheus",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "REST API",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Web Hosting",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Computing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "The Advantages of Cloud Computing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Cloud Service Provider",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Management",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Native",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Digital Transformation",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "The Different Types of Cloud Computing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "High Performance Computing (HPC)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Microservices Architecture",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Multicloud",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Virtual Private Server (VPS)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Apache Hadoop",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Apache Iceberg",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Apache Kafka",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Apache Spark",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Big Data",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Business Intelligence",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Analytics",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Data Cloud",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Data Governance",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Data Integration",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Data Lake",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Data Lakehouse",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Data Warehouse",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Data Warehouse as a Service (DWaaS)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "ELT",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "ETL",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Predictive Analytics",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Presto",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Streaming Analytics",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Time Series",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "The Differences Between PostgreSQL and SQL Server",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Cloud Database",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Database Migration",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Database Normalization",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Managed Database Service",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "MySQL",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "NoSQL",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "PostgreSQL",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Redis Database",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Relational Database",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "SQL Databases",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Transactional Databases",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Vector Database",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Arm Based Processors",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Binary Large Object Storage",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Architecture",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Elasticity",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Hosting",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Migration",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Cloud Storage as a Service",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Enterprise Cloud Computing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "IaaS",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Load Balancing",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "PaaS (Platform as a Service)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "PaaS Versus IaaS Versus SaaS Versus CaaS: How Are They Different?",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Server Hosting",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Software as a Service (SaaS)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Serverless Architecture",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Video on Demand (VOD)",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Virtual Machines",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "A Virtual Server",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Virtual Hosting",
+     "inDefinedTermSet": "https://nirholas.github.io/cloud-computing/#glossary"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "cloud-computing",
+   "description": "A plain-language glossary of 153 cloud computing, AI/ML, data analytics, database and infrastructure terms, also available as JSON and through a dependency-free Node.js command-line lookup.",
+   "url": "https://nirholas.github.io/cloud-computing/",
+   "codeRepository": "https://github.com/nirholas/cloud-computing",
+   "programmingLanguage": "JavaScript",
+   "runtimePlatform": "Node.js",
+   "author": {
+    "@type": "Person",
+    "name": "nirholas",
+    "url": "https://github.com/nirholas"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is cloud-computing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "cloud-computing is a plain-language glossary of 153 cloud computing, AI/ML, data and infrastructure terms. Each term has a one-line explanation of what it means and why it matters. The glossary lives in README.md, and a mirrored JSON block and a small Node.js command-line tool make it easy to query from scripts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which topics does the glossary cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI and ML (15), Applications of AI (43), App Modernization (32), Cloud Basics (11), Data Analytics (20), Databases (13), Infrastructure (19)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I look up a term from the command line?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Clone the repository, then run node scripts/glossary.mjs define \"federated learning\". Use search kubernetes to match names and descriptions, and list databases to print every term in a section."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I load the glossary from my own code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The end of README.md carries every entry as a fenced JSON block shaped as { \"\u003csection>\": [{ \"topic\", \"question\", \"description\" }] }. The helpers parseJsonBlock, entries, find and search are exported from scripts/glossary.mjs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I need to install?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Node.js 22.20 or newer (or 24.5 and newer), as set in the engines field of package.json. There are no dependencies to install."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check that an edit did not break the glossary?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Run node scripts/glossary.mjs check. It confirms the JSON block parses, every entry has a topic and description, and each ### heading has a matching JSON entry and the reverse. npm test runs the same check plus the parser and CLI tests."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI agents and LLM tools use it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The repository ships AGENTS.md, llms.txt and llms-full.txt, and the JSON block gives tools a structured copy of every entry."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{--bg:#0b0d12;--panel:#12151d;--panel2:#161a24;--line:#242a38;--fg:#e7eaf3;
@@ -57,58 +924,74 @@ th{background:var(--panel2)}
 footer.site{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13.5px}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .badge{border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:12px;color:var(--muted)}
+.count{font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:6px}
+.terms{columns:1;margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--muted)}
+details summary{cursor:pointer;color:var(--accent);font-size:14px}
+details summary:hover{text-decoration:underline}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;margin-bottom:10px}
+details.faq summary{font-weight:600;color:var(--fg);font-size:16px}
+details.faq p{margin:10px 0 0;color:var(--muted)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.copy:active{transform:translateY(1px)}
 </style></head><body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="./index.html">cloud-computing <span>docs</span></a>
+  <a class="brand" href="./">cloud-computing <span>glossary</span></a>
   <nav class="top">
-    <a href="#start">Get started</a><a href="#examples">Examples</a>
-    <a href="./getting-started.md">Guide</a>
+    <a href="#topics">Topics</a><a href="#cli">Command line</a><a href="#faq">FAQ</a>
     <a href="https://github.com/nirholas/cloud-computing">GitHub</a>
   </nav>
 </div></header>
-<div class="wrap">
+<main class="wrap">
 <section class="hero" style="border:0">
   <span class="eyebrow">nirholas / cloud-computing</span>
-  <h1>cloud-computing</h1>
-  <p class="lede">A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms — 153 entries grouped by topic, each with a one-line explanation of what the term means and why it matters.</p>
-  <div class="badges"></div>
+  <h1>Cloud computing glossary</h1>
+  <p class="lede">cloud-computing is a plain-language glossary of 153 cloud computing, AI/ML, data and infrastructure terms. Each entry says what the term means and why it matters, and the whole set is also available as JSON and through a small Node.js command-line lookup.</p>
   <div class="cta">
-    <a class="btn" href="#start">Get started</a>
+    <a class="btn" href="https://github.com/nirholas/cloud-computing/blob/main/README.md">Read the glossary</a>
     <a class="btn ghost" href="https://github.com/nirholas/cloud-computing">View source</a>
   </div>
   <div class="install"><code>git clone https://github.com/nirholas/cloud-computing.git</code><button class="copy" type="button">Copy</button></div>
 </section>
 
-<section id="features"><h2 class="sec">What it does</h2><p class="sub">Capabilities documented in this repository.</p><div class="grid"><div class="card"><h3>AI and ML</h3><p>See the <a href="https://github.com/nirholas/cloud-computing#readme">full documentation</a> for details.</p></div><div class="card"><h3>AIOps</h3><p>See the <a href="https://github.com/nirholas/cloud-computing#readme">full documentation</a> for details.</p></div><div class="card"><h3>Agentic AI</h3><p>See the <a href="https://github.com/nirholas/cloud-computing#readme">full documentation</a> for details.</p></div><div class="card"><h3>An AI Model</h3><p>See the <a href="https://github.com/nirholas/cloud-computing#readme">full documentation</a> for details.</p></div><div class="card"><h3>Convolutional Neural Networks</h3><p>See the <a href="https://github.com/nirholas/cloud-computing#readme">full documentation</a> for details.</p></div><div class="card"><h3>Entity Extraction</h3><p>See the <a href="https://github.com/nirholas/cloud-computing#readme">full documentation</a> for details.</p></div></div></section>
-
-<section id="start">
-  <h2 class="sec">Get started</h2>
-  <p class="sub">Install it, then run your first command.</p>
-  <pre><code>git clone https://github.com/nirholas/cloud-computing.git</code></pre>
-  
-  <p><a href="./getting-started.md">Read the full getting started guide</a></p>
-</section>
-
-<section id="examples">
-  <h2 class="sec">Examples</h2>
-  <p class="sub">Taken directly from this repository's documentation.</p>
-  <p>Browse the <a href='https://github.com/nirholas/cloud-computing'>repository</a> for usage.</p>
-  <p><a href="./examples.md">More examples</a></p>
-</section>
-
-<section id="more">
-  <h2 class="sec">Reference</h2>
+<section id="topics"><h2 class="sec">Topics</h2><p class="sub">153 terms in 7 sections. Every term is a heading in <a href="https://github.com/nirholas/cloud-computing/blob/main/README.md">README.md</a>.</p>
   <div class="grid">
-    <a class="card" href="https://github.com/nirholas/cloud-computing#readme"><h3>Full README</h3><p>Complete reference documentation.</p></a>
-    <a class="card" href="./getting-started.md"><h3>Getting started</h3><p>Install, configure, and run.</p></a>
-    <a class="card" href="./examples.md"><h3>Examples</h3><p>Copy-paste snippets that work.</p></a>
-    <a class="card" href="https://github.com/nirholas/cloud-computing/issues"><h3>Issues</h3><p>Report a bug or request a feature.</p></a>
+    <div class="card"><h3>AI and ML <span class="count">15</span></h3><details><summary>Show the 15 terms</summary><ul class="terms"><li>AIOps</li><li>Agentic AI</li><li>An AI Model</li><li>Convolutional Neural Networks</li><li>Entity Extraction</li><li>Federated Learning</li><li>Foundation Models</li><li>Generative Adversarial Networks</li><li>Model Context Protocol</li><li>Reinforcement Learning</li><li>Robotic Process Automation</li><li>Stemming</li><li>Vibe Coding</li><li>A Multi-Agent System</li><li>GPT</li></ul></details><p><code>list ai_and_ml</code></p></div>
+    <div class="card"><h3>Applications of AI <span class="count">43</span></h3><details><summary>Show the 43 terms</summary><ul class="terms"><li>Applications of Artificial Intelligence</li><li>Artificial Intelligence</li><li>Artificial General Intelligence</li><li>Artificial Intelligence Versus Machine Learning</li><li>AI Agents</li><li>AI Chatbots</li><li>AI Code Generation</li><li>AI Data Analytics</li><li>AI in Banking</li><li>AI for Developers</li><li>AI in Finance</li><li>AI in Healthcare</li><li>AI Hallucinations</li><li>AI Summarization</li><li>Cognitive Computing</li><li>Conversational AI</li><li>Data Labeling</li><li>Deep Learning</li><li>Deep Learning Versus Machine Learning Versus AI</li><li>Enterprise AI</li><li>Full-Text Search</li><li>Fuzzy Search</li><li>Generative AI</li><li>A GPU and Its Role in AI</li><li>Human-in-the-Loop</li><li>Kubeflow</li><li>LangChain</li><li>A Large Language Model</li><li>LLMOps</li><li>Machine Learning</li><li>MLOps</li><li>Multimodal AI</li><li>Natural Language Processing (NLP)</li><li>A Neural Network</li><li>Optical Character Recognition (OCR)</li><li>Prompt Engineering</li><li>Retrieval-Augmented Generation</li><li>Semantic Search</li><li>Supervised Versus Unsupervised Learning</li><li>Supervised Learning</li><li>Text-to-Image AI</li><li>Time Series</li><li>Unsupervised Learning</li></ul></details><p><code>list applications_of_ai</code></p></div>
+    <div class="card"><h3>App Modernization <span class="count">32</span></h3><details><summary>Show the 32 terms</summary><ul class="terms"><li>Platform Engineering Versus DevOps</li><li>AI Inference</li><li>A Kubernetes Cluster</li><li>An Application Platform</li><li>API Development</li><li>API Management</li><li>Application Monitoring</li><li>Batch Inference</li><li>Cloud FinOps</li><li>Containers</li><li>Containers as a Service (CaaS)</li><li>Containerization</li><li>Containerized Applications</li><li>Container Orchestration</li><li>Event Driven Architecture</li><li>Hybrid Cloud</li><li>Internal Developer Platform</li><li>Istio</li><li>Kubernetes</li><li>Legacy Modernization</li><li>Low Code</li><li>Low Code Vs. No Code</li><li>No Code</li><li>OpenTelemetry</li><li>A Private Cloud</li><li>A Public Cloud</li><li>Python Hosting</li><li>Serverless Computing</li><li>Containers Versus VMs (Virtual Machines)</li><li>Prometheus</li><li>REST API</li><li>Web Hosting</li></ul></details><p><code>list app_modernization</code></p></div>
+    <div class="card"><h3>Cloud Basics <span class="count">11</span></h3><details><summary>Show the 11 terms</summary><ul class="terms"><li>Cloud Computing</li><li>The Advantages of Cloud Computing</li><li>A Cloud Service Provider</li><li>Cloud Management</li><li>Cloud Native</li><li>Digital Transformation</li><li>The Different Types of Cloud Computing</li><li>High Performance Computing (HPC)</li><li>Microservices Architecture</li><li>Multicloud</li><li>A Virtual Private Server (VPS)</li></ul></details><p><code>list cloud_basics</code></p></div>
+    <div class="card"><h3>Data Analytics <span class="count">20</span></h3><details><summary>Show the 20 terms</summary><ul class="terms"><li>Apache Hadoop</li><li>Apache Iceberg</li><li>Apache Kafka</li><li>Apache Spark</li><li>Big Data</li><li>Business Intelligence</li><li>Cloud Analytics</li><li>A Data Cloud</li><li>Data Governance</li><li>Data Integration</li><li>A Data Lake</li><li>A Data Lakehouse</li><li>A Data Warehouse</li><li>Data Warehouse as a Service (DWaaS)</li><li>ELT</li><li>ETL</li><li>Predictive Analytics</li><li>Presto</li><li>Streaming Analytics</li><li>Time Series</li></ul></details><p><code>list data_analytics</code></p></div>
+    <div class="card"><h3>Databases <span class="count">13</span></h3><details><summary>Show the 13 terms</summary><ul class="terms"><li>The Differences Between PostgreSQL and SQL Server</li><li>A Cloud Database</li><li>Database Migration</li><li>Database Normalization</li><li>A Managed Database Service</li><li>MySQL</li><li>NoSQL</li><li>PostgreSQL</li><li>Redis Database</li><li>A Relational Database</li><li>SQL Databases</li><li>Transactional Databases</li><li>A Vector Database</li></ul></details><p><code>list databases</code></p></div>
+    <div class="card"><h3>Infrastructure <span class="count">19</span></h3><details><summary>Show the 19 terms</summary><ul class="terms"><li>Arm Based Processors</li><li>Binary Large Object Storage</li><li>Cloud Architecture</li><li>Cloud Elasticity</li><li>Cloud Hosting</li><li>Cloud Migration</li><li>Cloud Storage as a Service</li><li>Enterprise Cloud Computing</li><li>IaaS</li><li>Load Balancing</li><li>PaaS (Platform as a Service)</li><li>PaaS Versus IaaS Versus SaaS Versus CaaS: How Are They Different?</li><li>Server Hosting</li><li>Software as a Service (SaaS)</li><li>Serverless Architecture</li><li>Video on Demand (VOD)</li><li>Virtual Machines</li><li>A Virtual Server</li><li>Virtual Hosting</li></ul></details><p><code>list infrastructure</code></p></div>
   </div>
 </section>
-</div>
+
+<section id="cli">
+  <h2 class="sec">Look terms up from the command line</h2>
+  <p class="sub">Needs Node.js 22.20 or newer. Nothing to install.</p>
+  <pre><code>git clone https://github.com/nirholas/cloud-computing.git
+cd cloud-computing
+node scripts/glossary.mjs define "federated learning"   # print one entry
+node scripts/glossary.mjs search kubernetes              # find terms by name or description
+node scripts/glossary.mjs list databases                 # list every term in a section
+node scripts/glossary.mjs check                          # verify headings and the JSON block agree</code></pre>
+  <p>More recipes, including loading the JSON block from your own code, are in the <a href="https://github.com/nirholas/cloud-computing/blob/main/docs/examples.md">examples</a> and the <a href="https://github.com/nirholas/cloud-computing/blob/main/docs/getting-started.md">getting started guide</a>.</p>
+</section>
+
+<section id="faq">
+  <h2 class="sec">FAQ</h2>
+  <details class="faq"><summary>What is cloud-computing?</summary><p>cloud-computing is a plain-language glossary of 153 cloud computing, AI/ML, data and infrastructure terms. Each term has a one-line explanation of what it means and why it matters. The glossary lives in README.md, and a mirrored JSON block and a small Node.js command-line tool make it easy to query from scripts.</p></details>
+  <details class="faq"><summary>Which topics does the glossary cover?</summary><p>AI and ML (15), Applications of AI (43), App Modernization (32), Cloud Basics (11), Data Analytics (20), Databases (13), Infrastructure (19).</p></details>
+  <details class="faq"><summary>How do I look up a term from the command line?</summary><p>Clone the repository, then run <code>node scripts/glossary.mjs define "federated learning"</code>. Use <code>search kubernetes</code> to match names and descriptions, and <code>list databases</code> to print every term in a section.</p></details>
+  <details class="faq"><summary>Can I load the glossary from my own code?</summary><p>Yes. The end of README.md carries every entry as a fenced JSON block shaped as <code>{ "&lt;section&gt;": [{ "topic", "question", "description" }] }</code>. The helpers <code>parseJsonBlock</code>, <code>entries</code>, <code>find</code> and <code>search</code> are exported from <code>scripts/glossary.mjs</code>.</p></details>
+  <details class="faq"><summary>What do I need to install?</summary><p>Node.js 22.20 or newer (or 24.5 and newer), as set in the <code>engines</code> field of package.json. There are no dependencies to install.</p></details>
+  <details class="faq"><summary>How do I check that an edit did not break the glossary?</summary><p>Run <code>node scripts/glossary.mjs check</code>. It confirms the JSON block parses, every entry has a topic and description, and each <code>###</code> heading has a matching JSON entry and the reverse. <code>npm test</code> runs the same check plus the parser and CLI tests.</p></details>
+  <details class="faq"><summary>Can AI agents and LLM tools use it?</summary><p>Yes. The repository ships <a href="https://github.com/nirholas/cloud-computing/blob/main/AGENTS.md">AGENTS.md</a>, <a href="https://github.com/nirholas/cloud-computing/blob/main/llms.txt">llms.txt</a> and <a href="https://github.com/nirholas/cloud-computing/blob/main/llms-full.txt">llms-full.txt</a>, and the JSON block gives tools a structured copy of every entry.</p></details>
+</section>
+</main>
 <footer class="site"><div class="wrap">
   <a href="https://github.com/nirholas/cloud-computing">github.com/nirholas/cloud-computing</a>
-  &middot; Documentation generated from this repository's own README and manifest.
+  &middot; <a href="https://github.com/nirholas/cloud-computing/blob/main/llms.txt">llms.txt</a>
+  &middot; <a href="https://github.com/nirholas/cloud-computing/issues">Issues</a>
 </div></footer>
 <script>
 document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{

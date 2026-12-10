@@ -14,7 +14,7 @@ cd cloud-computing
 node scripts/glossary.mjs define "Kubernetes"
 ```
 
-This needs Node.js 18 or newer. There are no dependencies.
+This needs Node.js 22.20 or newer (or 24.5 and newer). There are no dependencies.
 
 ## Verify the install
 
