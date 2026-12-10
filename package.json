@@ -10,7 +10,7 @@
   "repository": { "type": "git", "url": "git+https://github.com/nirholas/cloud-computing.git" },
   "homepage": "https://nirholas.github.io/cloud-computing/",
   "bugs": { "url": "https://github.com/nirholas/cloud-computing/issues" },
-  "engines": { "node": ">=18" },
+  "engines": { "node": "^22.20.0 || >=24.5.0" },
   "scripts": {
     "check": "node scripts/glossary.mjs check",
     "define": "node scripts/glossary.mjs define",
